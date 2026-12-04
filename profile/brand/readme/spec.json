@@ -1,0 +1,142 @@
+{
+  "palette": "spectral-navy",
+  "palette_overrides": {
+    "bg": "#0c0a21",
+    "card": "#141133",
+    "subcard": "#1c1848",
+    "chip": "#221d54",
+    "border": "#2e2968",
+    "border_light": "#4a458c",
+    "fg": "#f4f2fa",
+    "muted": "#b8b5d4",
+    "dim": "#8a86ad",
+    "cyan": "#ebae45",
+    "blue": "#a6a9ec",
+    "violet": "#7b79cf",
+    "teal": "#5fd49a",
+    "amber": "#fbe08c",
+    "coral": "#e87966"
+  },
+  "attribution": false,
+  "divider": true,
+  "hero": {
+    "wordmark": "CipherTLS",
+    "eyebrow": "VERIFIABLE OPENSSL  \u00b7  HUMAN + AI SAFE",
+    "mark": {
+      "svg_file": "../../../brand/nautilus.svg",
+      "preserve_colors": true,
+      "tile_from": "#241f5e",
+      "tile_to": "#120f36",
+      "tile_border": "#4a458c"
+    },
+    "headline": [
+      "Real OpenSSL.",
+      "Zero hallucinated flags."
+    ],
+    "headline_second_accent": "cyan",
+    "subtitle": [
+      "Deterministic grounding over unmodified upstream OpenSSL.",
+      "Pinned manuals, host stack probes, and shell-free execution."
+    ],
+    "chips": [
+      {
+        "label": "OpenSSL 4.x / 3.x",
+        "accent": "cyan"
+      },
+      {
+        "label": "Shell-Free Bridge",
+        "accent": "blue"
+      },
+      {
+        "label": "Apache-2.0",
+        "accent": "teal"
+      }
+    ],
+    "schematic": {
+      "title": "GROUNDED PIPELINE",
+      "left": {
+        "title": "OPENSSL",
+        "sub": "exact probe"
+      },
+      "center": {
+        "title": "PINNED POD",
+        "sub1": "sha256 doc",
+        "sub2": "typed argv"
+      },
+      "right": {
+        "title": "RESULT",
+        "sub": "verified"
+      },
+      "status": "m6.0 spike validated \u00b7 pre-0.1",
+      "status_accent": "teal"
+    }
+  },
+  "nav": [
+    {
+      "label": "Core Engine",
+      "url": "https://github.com/cipherTLS-io/core",
+      "accent": "cyan"
+    },
+    {
+      "label": "Program PRD",
+      "url": "https://github.com/cipherTLS-io/core/blob/main/docs/PRD.md",
+      "accent": "blue"
+    },
+    {
+      "label": "M6.0 Findings",
+      "url": "https://github.com/cipherTLS-io/core/blob/main/docs/findings-m6.md",
+      "accent": "teal"
+    },
+    {
+      "label": "Limitations",
+      "url": "https://github.com/cipherTLS-io/core/blob/main/docs/user/limitations.md",
+      "accent": "amber"
+    }
+  ],
+  "cards": [
+    {
+      "eyebrow": "PUBLIC  \u00b7  GO ENGINE",
+      "title": "ciphertls-io/core",
+      "accent": "cyan",
+      "url": "https://github.com/cipherTLS-io/core",
+      "lines": [
+        "Version-pinned OpenSSL manuals, host stack probe,",
+        "typed command bridge, and selective drift checks."
+      ],
+      "footer": "M6.0 SPIKE VALIDATED  \u00b7  APACHE-2.0"
+    },
+    {
+      "eyebrow": "PRIVATE PREVIEW  \u00b7  CLI",
+      "title": "aitls",
+      "accent": "blue",
+      "url": "#repositories",
+      "lines": [
+        "Deterministic OpenSSL companion CLI (M6/M7) and",
+        "later operator inspection workbench (M0-M3)."
+      ],
+      "footer": "PRIVATE UNTIL M6 PREVIEW"
+    },
+    {
+      "eyebrow": "PUBLIC  \u00b7  GRADED LABS",
+      "title": "openssl-workshop",
+      "accent": "teal",
+      "url": "https://github.com/cipherTLS-io/openssl-workshop",
+      "lines": [
+        "Hands-on OpenSSL lessons graded on real artifacts",
+        "against pinned releases with drift revalidation."
+      ],
+      "footer": "SCAFFOLD  \u00b7  POST-M6 SCOPE"
+    },
+    {
+      "eyebrow": "ARCHITECTURE  \u00b7  EVIDENCE",
+      "title": "Program PRD & M6.0 Findings",
+      "accent": "amber",
+      "url": "https://github.com/cipherTLS-io/core/blob/main/docs/PRD.md",
+      "lines": [
+        "Unified mission, repo boundaries, frozen limits,",
+        "and the companion-result/v1 contract."
+      ],
+      "footer": "OPENSSL 4.1.0 + LIBRESSL 3.3.6"
+    }
+  ]
+}

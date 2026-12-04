@@ -1,6 +1,25 @@
-<p align="left">
-  <img src="https://raw.githubusercontent.com/cipherTLS-io/.github/main/brand/nautilus.svg" alt="CipherTLS Nautilus" width="84" />
+<!-- markframe:start -->
+<p align="center">
+  <img src="./brand/readme/hero.svg" width="100%" alt="Header"/>
 </p>
+
+<p align="center">
+  <a href="https://github.com/cipherTLS-io/core"><img src="./brand/readme/nav-core-engine.svg" alt="Core Engine"/></a>&nbsp;
+  <a href="https://github.com/cipherTLS-io/core/blob/main/docs/PRD.md"><img src="./brand/readme/nav-program-prd.svg" alt="Program PRD"/></a>&nbsp;
+  <a href="https://github.com/cipherTLS-io/core/blob/main/docs/findings-m6.md"><img src="./brand/readme/nav-m6-0-findings.svg" alt="M6.0 Findings"/></a>&nbsp;
+  <a href="https://github.com/cipherTLS-io/core/blob/main/docs/user/limitations.md"><img src="./brand/readme/nav-limitations.svg" alt="Limitations"/></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/cipherTLS-io/core"><img src="./brand/readme/card-ciphertls-io-core.svg" width="48.8%" alt="ciphertls-io/core"/></a>&nbsp;
+  <a href="#repositories"><img src="./brand/readme/card-aitls.svg" width="48.8%" alt="aitls"/></a>
+  <br/>
+  <a href="https://github.com/cipherTLS-io/openssl-workshop"><img src="./brand/readme/card-openssl-workshop.svg" width="48.8%" alt="openssl-workshop"/></a>&nbsp;
+  <a href="https://github.com/cipherTLS-io/core/blob/main/docs/PRD.md"><img src="./brand/readme/card-program-prd-m6-0-findings.svg" width="48.8%" alt="Program PRD &amp; M6.0 Findings"/></a>
+</p>
+
+---
+<!-- markframe:end -->
 
 # CipherTLS
 
