@@ -23,11 +23,13 @@
     "wordmark": "CipherTLS",
     "eyebrow": "VERIFIABLE OPENSSL  \u00b7  HUMAN + AI SAFE",
     "mark": {
-      "svg_file": "../../../brand/nautilus.svg",
+      "svg_file": "../nautilus-animated.svg",
       "preserve_colors": true,
       "tile_from": "#241f5e",
       "tile_to": "#120f36",
-      "tile_border": "#4a458c"
+      "tile_border": "#4a458c",
+      "tile_sheen": "#fbe08c",
+      "tile_sheen_dur": "8.0s"
     },
     "headline": [
       "Real OpenSSL.",
@@ -68,7 +70,8 @@
         "sub": "verified"
       },
       "status": "m6.0 spike validated \u00b7 pre-0.1",
-      "status_accent": "teal"
+      "status_accent": "teal",
+      "status_pulse": true
     }
   },
   "nav": [
