@@ -37,16 +37,18 @@ natural-language routing** (`aitls`) and **graded human labs** (`openssl-worksho
 
 | Repo | What it does | Status |
 |---|---|---|
-| [core](https://github.com/cipherTLS-io/core) | Ground-truth Go engine — version-pinned OpenSSL docs, host stack probe, typed command bridge (`companion-result/v1`), drift detection, and program PRD | Public · scaffold + `M6.0` spike validated |
-| `aitls` | AI-grounded companion CLI (`v0.1` `M6`/`M7`) and later operator inspection workbench (`M0`–`M3`) over unmodified OpenSSL | Private until `M6` preview |
-| [openssl-workshop](https://github.com/cipherTLS-io/openssl-workshop) | Hands-on OpenSSL lessons graded on real artifacts against pinned releases, with drift revalidation | Public · scaffold (later scope after `M6`) |
+| [core](https://github.com/cipherTLS-io/core) | Ground-truth Rust engine (`crates/`) + stdlib zero-CGo Go SDK (`bindings/go/`) — version-pinned OpenSSL docs, host probe, bounded shell-free bridge (`companion-result/v1`), selective drift detection, optional `M7` NL router, and program PRD | Public · `M6` + `M7` verified (`OpenSSL 4.1.0` & `4.1.1`) |
+| [aitls](https://github.com/cipherTLS-io/aitls) | Deterministic companion CLI (`aitls probe`, `doc`, `expiry`, opt-in review-first `ask`) and later operator inspection workbench (`M0`–`M3`) over unmodified OpenSSL | Public · `M6` + `M7` verified |
+| [openssl-workshop](https://github.com/cipherTLS-io/openssl-workshop) | Hands-on OpenSSL lessons graded on real artifacts against pinned releases, with drift revalidation | Public · scaffold (later scope after `M0`) |
 
 ## Status
 
-Pre-0.1. **No working product release is published yet.** `core M6.0` (spike validation against
-real OpenSSL 4.1.0, LibreSSL 3.3.6, and upstream `openssl-4.1.0` manuals) is validated; `M6.1`–`M6.4`
-implementation is next. Independent, clean-room open source — no sponsorship or endorsement by the
-OpenSSL Foundation is claimed. One maintainer (`veronaimars`).
+Pre-0.1. **No binary release is published yet.** Both `core` and `aitls` have passed their `M6`
+(deterministic documentation companion & read-only expiry bridge) and optional `M7` (bounded
+review-first NL router evaluation) acceptance gates against real Homebrew OpenSSL `4.1.0`/`4.1.1`
+and Apple LibreSSL `3.3.6`; `M0` (multi-stack host probe, `3.5` vs `4.1` manpage diffing, and
+pinned-container chain checks) is next. Independent, clean-room open source — no sponsorship or
+endorsement by the OpenSSL Foundation is claimed. One maintainer (`veronaimars`).
 
 ## Where to start
 
