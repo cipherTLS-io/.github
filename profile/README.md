@@ -1,21 +1,21 @@
 <!-- markframe:start -->
 <p align="center">
-  <img src="./brand/readme/hero.svg" width="100%" alt="Header"/>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/hero.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/hero-light.svg"/><img src="./brand/readme/hero.svg" width="100%" alt="CipherTLS -- Real OpenSSL. Zero hallucinated flags."/></picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/cipherTLS-io/core"><img src="./brand/readme/nav-core-engine.svg" alt="Core Engine"/></a>&nbsp;
-  <a href="https://github.com/cipherTLS-io/core/blob/main/docs/PRD.md"><img src="./brand/readme/nav-program-prd.svg" alt="Program PRD"/></a>&nbsp;
-  <a href="https://github.com/cipherTLS-io/core/blob/main/docs/findings-m6.md"><img src="./brand/readme/nav-m6-0-findings.svg" alt="M6.0 Findings"/></a>&nbsp;
-  <a href="https://github.com/cipherTLS-io/core/blob/main/docs/user/limitations.md"><img src="./brand/readme/nav-limitations.svg" alt="Limitations"/></a>
+  <a href="https://github.com/cipherTLS-io/core"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/nav-core-engine.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/nav-core-engine-light.svg"/><img src="./brand/readme/nav-core-engine.svg" alt="Core Engine"/></picture></a>&nbsp;
+  <a href="https://github.com/cipherTLS-io/core/blob/main/docs/PRD.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/nav-program-prd.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/nav-program-prd-light.svg"/><img src="./brand/readme/nav-program-prd.svg" alt="Program PRD"/></picture></a>&nbsp;
+  <a href="https://github.com/cipherTLS-io/core/blob/main/docs/findings-m6.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/nav-m6-0-findings.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/nav-m6-0-findings-light.svg"/><img src="./brand/readme/nav-m6-0-findings.svg" alt="M6.0 Findings"/></picture></a>&nbsp;
+  <a href="https://github.com/cipherTLS-io/core/blob/main/docs/user/limitations.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/nav-limitations.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/nav-limitations-light.svg"/><img src="./brand/readme/nav-limitations.svg" alt="Limitations"/></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/cipherTLS-io/core"><img src="./brand/readme/card-ciphertls-io-core.svg" width="48.8%" alt="ciphertls-io/core"/></a>&nbsp;
-  <a href="#repositories"><img src="./brand/readme/card-aitls.svg" width="48.8%" alt="aitls"/></a>
+  <a href="https://github.com/cipherTLS-io/core"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/card-ciphertls-io-core.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/card-ciphertls-io-core-light.svg"/><img src="./brand/readme/card-ciphertls-io-core.svg" width="48.8%" alt="ciphertls-io/core"/></picture></a>&nbsp;
+  <a href="https://github.com/cipherTLS-io/aitls"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/card-aitls.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/card-aitls-light.svg"/><img src="./brand/readme/card-aitls.svg" width="48.8%" alt="aitls"/></picture></a>
   <br/>
-  <a href="https://github.com/cipherTLS-io/openssl-workshop"><img src="./brand/readme/card-openssl-workshop.svg" width="48.8%" alt="openssl-workshop"/></a>&nbsp;
-  <a href="https://github.com/cipherTLS-io/core/blob/main/docs/PRD.md"><img src="./brand/readme/card-program-prd-m6-0-findings.svg" width="48.8%" alt="Program PRD &amp; M6.0 Findings"/></a>
+  <a href="https://github.com/cipherTLS-io/openssl-workshop"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/card-openssl-workshop.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/card-openssl-workshop-light.svg"/><img src="./brand/readme/card-openssl-workshop.svg" width="48.8%" alt="openssl-workshop"/></picture></a>&nbsp;
+  <a href="https://github.com/cipherTLS-io/core/blob/main/docs/PRD.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/card-program-prd-m6-0-findings.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/card-program-prd-m6-0-findings-light.svg"/><img src="./brand/readme/card-program-prd-m6-0-findings.svg" width="48.8%" alt="Program PRD &amp; M6.0 Findings"/></picture></a>
 </p>
 
 ---
@@ -35,20 +35,42 @@ natural-language routing** (`aitls`) and **graded human labs** (`openssl-worksho
 
 ## Repositories
 
+<!-- markframe:block:org-layers:start -->
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/diagram-org-layers.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/diagram-org-layers-light.svg"/><img src="./brand/readme/diagram-org-layers.svg" width="100%" alt="CIPHERTLS ARCHITECTURE BOUNDARIES -- CONSUMERS / GROUND-TRUTH CORE / UPSTREAM OPENSSL"/></picture>
+</p>
+<!-- markframe:block:org-layers:end -->
+
 | Repo | What it does | Status |
 |---|---|---|
 | [core](https://github.com/cipherTLS-io/core) | Ground-truth Rust engine (`crates/`) + stdlib zero-CGo Go SDK (`bindings/go/`) — version-pinned OpenSSL docs, host probe, bounded shell-free bridge (`companion-result/v1`), selective drift detection, optional `M7` NL router, and program PRD | Public · `M6` + `M7` verified (`OpenSSL 4.1.0` & `4.1.1`) |
-| [aitls](https://github.com/cipherTLS-io/aitls) | Deterministic companion CLI (`aitls probe`, `doc`, `expiry`, opt-in review-first `ask`) and later operator inspection workbench (`M0`–`M3`) over unmodified OpenSSL | Public · `M6` + `M7` verified |
+| [aitls](https://github.com/cipherTLS-io/aitls) | Deterministic companion CLI (`aitls probe`, `diff`, `doc`, `expiry`, `inspect`, `explain`, opt-in review-first `ask`) and later operator inspection workbench (`M1`–`M3`) over unmodified OpenSSL | Public · `M6` + `M7` + `M0` verified (host OpenSSL `4.1.1`) |
 | [openssl-workshop](https://github.com/cipherTLS-io/openssl-workshop) | Hands-on OpenSSL lessons graded on real artifacts against pinned releases, with drift revalidation | Public · scaffold (later scope after `M0`) |
 
 ## Status
 
-Pre-0.1. **No binary release is published yet.** Both `core` and `aitls` have passed their `M6`
-(deterministic documentation companion & read-only expiry bridge) and optional `M7` (bounded
-review-first NL router evaluation) acceptance gates against real Homebrew OpenSSL `4.1.0`/`4.1.1`
-and Apple LibreSSL `3.3.6`; `M0` (multi-stack host probe, `3.5` vs `4.1` manpage diffing, and
-pinned-container chain checks) is next. Independent, clean-room open source — no sponsorship or
-endorsement by the OpenSSL Foundation is claimed. One maintainer (`veronaimars`).
+<!-- markframe:block:org-status-kpis:start -->
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/stats-org-status-kpis.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/stats-org-status-kpis-light.svg"/><img src="./brand/readme/stats-org-status-kpis.svg" width="100%" alt="VERIFIED ACCEPTANCE STATE · V0.1.0 -- GATES PASSED: M6 · M7 · M0, NL EVAL: 35 / 35, PINNED DOCS: 4.1 / 3.5, CORE DEPS: 0"/></picture>
+</p>
+<!-- markframe:block:org-status-kpis:end -->
+
+Tagged `v0.1.0` (source and Go module only). **No prebuilt binary release is published yet.** Both
+`core` and `aitls` have passed their `M6` (deterministic documentation companion & read-only expiry
+bridge) and optional `M7` (bounded review-first NL router evaluation) acceptance gates against real
+Homebrew OpenSSL `4.1.0`/`4.1.1` and Apple LibreSSL `3.3.6`; `aitls` has also passed `M0`
+(multi-stack host probe, `3.5` vs `4.1` manpage diff, host-pinned chain inspect & explain), while
+`core` `M0` container builds (`M0.1`/`M0.3`) and `M0.5` gate remain pending a Docker daemon.
+Independent, clean-room open source — no sponsorship or endorsement by the OpenSSL Foundation is
+claimed. One maintainer (`veronaimars`).
+
+<!-- markframe:block:org-scope-notice:start -->
+<p align="center">
+  <a href="https://github.com/cipherTLS-io/core/blob/main/docs/user/limitations.md">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/callout-org-scope-notice.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/callout-org-scope-notice-light.svg"/><img src="./brand/readme/callout-org-scope-notice.svg" width="100%" alt="INDEPENDENT · V0.1.0 SOURCE: Clean-room open source — no prebuilt binaries published yet"/></picture>
+  </a>
+</p>
+<!-- markframe:block:org-scope-notice:end -->
 
 ## Where to start
 

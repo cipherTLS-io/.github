@@ -17,11 +17,29 @@
     "amber": "#fbe08c",
     "coral": "#e87966"
   },
+  "light_palette": "warm-paper",
+  "light_palette_overrides": {
+    "bg": "#faf8f5",
+    "card": "#ffffff",
+    "subcard": "#f3f0eb",
+    "chip": "#ece7df",
+    "border": "#dcd5ca",
+    "border_light": "#c5bdb0",
+    "fg": "#1a1638",
+    "muted": "#4b4668",
+    "dim": "#6e698a",
+    "cyan": "#9a6008",
+    "blue": "#4338ca",
+    "violet": "#6d28d9",
+    "teal": "#0f766e",
+    "amber": "#b45309",
+    "coral": "#c2410c"
+  },
   "attribution": false,
   "divider": true,
   "hero": {
     "wordmark": "CipherTLS",
-    "eyebrow": "VERIFIABLE OPENSSL  \u00b7  HUMAN + AI SAFE",
+    "eyebrow": "VERIFIABLE OPENSSL  ·  HUMAN + AI SAFE",
     "mark": {
       "svg_file": "../nautilus-animated.svg",
       "preserve_colors": true,
@@ -69,7 +87,7 @@
         "title": "RESULT",
         "sub": "verified"
       },
-      "status": "m6.0 spike validated \u00b7 pre-0.1",
+      "status": "M6 + M7 verified · v0.1.0 source",
       "status_accent": "teal",
       "status_pulse": true
     }
@@ -98,7 +116,7 @@
   ],
   "cards": [
     {
-      "eyebrow": "PUBLIC  \u00b7  GO ENGINE",
+      "eyebrow": "PUBLIC  ·  RUST CORE + GO SDK",
       "title": "ciphertls-io/core",
       "accent": "cyan",
       "url": "https://github.com/cipherTLS-io/core",
@@ -106,21 +124,21 @@
         "Version-pinned OpenSSL manuals, host stack probe,",
         "typed command bridge, and selective drift checks."
       ],
-      "footer": "M6.0 SPIKE VALIDATED  \u00b7  APACHE-2.0"
+      "footer": "M6 + M7 VERIFIED  ·  APACHE-2.0"
     },
     {
-      "eyebrow": "PRIVATE PREVIEW  \u00b7  CLI",
+      "eyebrow": "PUBLIC  ·  COMPANION CLI",
       "title": "aitls",
       "accent": "blue",
-      "url": "#repositories",
+      "url": "https://github.com/cipherTLS-io/aitls",
       "lines": [
-        "Deterministic OpenSSL companion CLI (M6/M7) and",
-        "later operator inspection workbench (M0-M3)."
+        "Deterministic OpenSSL companion CLI (M6/M7/M0) and",
+        "later operator inspection workbench (M1-M3)."
       ],
-      "footer": "PRIVATE UNTIL M6 PREVIEW"
+      "footer": "M6 + M7 + M0 VERIFIED  ·  APACHE-2.0"
     },
     {
-      "eyebrow": "PUBLIC  \u00b7  GRADED LABS",
+      "eyebrow": "PUBLIC  ·  GRADED LABS",
       "title": "openssl-workshop",
       "accent": "teal",
       "url": "https://github.com/cipherTLS-io/openssl-workshop",
@@ -128,10 +146,10 @@
         "Hands-on OpenSSL lessons graded on real artifacts",
         "against pinned releases with drift revalidation."
       ],
-      "footer": "SCAFFOLD  \u00b7  POST-M6 SCOPE"
+      "footer": "SCAFFOLD  ·  POST-M0 SCOPE"
     },
     {
-      "eyebrow": "ARCHITECTURE  \u00b7  EVIDENCE",
+      "eyebrow": "ARCHITECTURE  ·  EVIDENCE",
       "title": "Program PRD & M6.0 Findings",
       "accent": "amber",
       "url": "https://github.com/cipherTLS-io/core/blob/main/docs/PRD.md",
@@ -139,7 +157,86 @@
         "Unified mission, repo boundaries, frozen limits,",
         "and the companion-result/v1 contract."
       ],
-      "footer": "OPENSSL 4.1.0 + LIBRESSL 3.3.6"
+      "footer": "OPENSSL 4.1.0 / 4.1.1  ·  LIBRESSL"
     }
-  ]
+  ],
+  "blocks": {
+    "org-layers": {
+      "type": "diagram",
+      "variant": "layers",
+      "title": "CIPHERTLS ARCHITECTURE BOUNDARIES",
+      "meta": "3 LAYERS · CLEAN SEPARATION",
+      "caption": "FIG 1 — CONSUMERS DELEGATE ALL MANUAL RESOLUTION AND EXECUTION TO CIPHERTLS-IO/CORE",
+      "layers": [
+        {
+          "label": "CONSUMERS",
+          "sub": "CLI & graded labs",
+          "accent": "blue",
+          "items": ["aitls CLI", "openssl-workshop"],
+          "tag": "GO / SITE"
+        },
+        {
+          "label": "GROUND-TRUTH CORE",
+          "sub": "Rust + stdlib Go SDK",
+          "accent": "cyan",
+          "items": ["ciphertls-core", "bindings/go", "ciphertls-nl"],
+          "tag": "0-CGO"
+        },
+        {
+          "label": "UPSTREAM OPENSSL",
+          "sub": "Unmodified binaries & PODs",
+          "accent": "teal",
+          "items": ["OpenSSL 4.1.x", "OpenSSL 3.5.x", "LibreSSL 3.3.6"],
+          "tag": "READ-ONLY"
+        }
+      ]
+    },
+    "org-status-kpis": {
+      "type": "stats",
+      "variant": "monograph",
+      "eyebrow": "VERIFIED ACCEPTANCE STATE  ·  V0.1.0",
+      "meta": "OPENSSL 4.1.0 / 4.1.1 · LIBRESSL 3.3.6",
+      "caption": "METRICS 1 — RECORDED LOCAL GATE EVIDENCE ACROSS CORE AND AITLS",
+      "items": [
+        {
+          "label": "GATES PASSED",
+          "value": "M6 · M7 · M0",
+          "delta": "core+aitls",
+          "detail": "M0: aitls pass · core active",
+          "accent": "teal"
+        },
+        {
+          "label": "NL EVAL",
+          "value": "35 / 35",
+          "delta": "0 false",
+          "detail": "bounded-lexical-v1",
+          "accent": "cyan"
+        },
+        {
+          "label": "PINNED DOCS",
+          "value": "4.1 / 3.5",
+          "delta": "sha256",
+          "detail": "4.1 packs · 3.5/4.1 corpus",
+          "accent": "blue"
+        },
+        {
+          "label": "CORE DEPS",
+          "value": "0",
+          "delta": "stdlib",
+          "detail": "Rust + 0-CGo Go",
+          "accent": "amber"
+        }
+      ]
+    },
+    "org-scope-notice": {
+      "type": "callout",
+      "variant": "rule",
+      "kind": "note",
+      "badge": "INDEPENDENT · V0.1.0 SOURCE",
+      "title": "Clean-room open source — no prebuilt binaries published yet",
+      "lines": "Independent project built over unmodified upstream OpenSSL documentation and binaries; no sponsorship or endorsement by the OpenSSL Foundation is claimed.",
+      "cta": "LIMITATIONS ↗",
+      "url": "https://github.com/cipherTLS-io/core/blob/main/docs/user/limitations.md"
+    }
+  }
 }

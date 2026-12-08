@@ -206,15 +206,15 @@
     <text x="36" y="178" fill="#b8b5d4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Pinned manuals, host stack probes, and shell-free execution.</text>
 
     <g transform="translate(36, 196)">
-      <rect x="0" y="0" width="153" height="24" rx="12" fill="#221d54" stroke="#2e2968"/>
+      <rect x="0" y="0" width="136" height="24" rx="12" fill="#221d54" stroke="#2e2968"/>
       <circle cx="14" cy="12" r="3.5" fill="#ebae45"/>
       <text x="25" y="16" fill="#f4f2fa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">OpenSSL 4.x / 3.x</text>
-      <rect x="163" y="0" width="153" height="24" rx="12" fill="#221d54" stroke="#2e2968"/>
-      <circle cx="177" cy="12" r="3.5" fill="#a6a9ec"/>
-      <text x="188" y="16" fill="#f4f2fa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">Shell-Free Bridge</text>
-      <rect x="326" y="0" width="106" height="24" rx="12" fill="#221d54" stroke="#2e2968"/>
-      <circle cx="340" cy="12" r="3.5" fill="#5fd49a"/>
-      <text x="351" y="16" fill="#f4f2fa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">Apache-2.0</text>
+      <rect x="146" y="0" width="132" height="24" rx="12" fill="#221d54" stroke="#2e2968"/>
+      <circle cx="160" cy="12" r="3.5" fill="#a6a9ec"/>
+      <text x="171" y="16" fill="#f4f2fa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">Shell-Free Bridge</text>
+      <rect x="288" y="0" width="100" height="24" rx="12" fill="#221d54" stroke="#2e2968"/>
+      <circle cx="302" cy="12" r="3.5" fill="#5fd49a"/>
+      <text x="313" y="16" fill="#f4f2fa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">Apache-2.0</text>
     </g>
     <g transform="translate(528, 38)">
       <rect x="0" y="0" width="296" height="162" rx="12" fill="#141133" fill-opacity="0.92" stroke="#2e2968"/>
@@ -243,7 +243,7 @@
       <rect x="16" y="120" width="264" height="26" rx="6" fill="#0c0a21" stroke="#2e2968"/>
       <circle class="mf-status-ring" cx="30" cy="133" r="3.2" fill="none" stroke="#5fd49a" stroke-width="1.2"/>
       <circle cx="30" cy="133" r="3" fill="#5fd49a"/>
-      <text x="41" y="137" fill="#b8b5d4" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10">m6.0 spike validated · pre-0.1</text>
+      <text x="41" y="137" fill="#b8b5d4" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10">M6 + M7 verified · v0.1.0 source</text>
     </g>
   </g>
   <rect x="0.5" y="0.5" width="859" height="237" rx="14" stroke="#2e2968"/>
