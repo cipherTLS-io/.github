@@ -43,8 +43,8 @@ natural-language routing** (`aitls`) and **graded human labs** (`openssl-worksho
 
 | Repo | What it does | Status |
 |---|---|---|
-| [core](https://github.com/cipherTLS-io/core) | Ground-truth Rust engine (`crates/`) + stdlib zero-CGo Go SDK (`bindings/go/`) — version-pinned OpenSSL docs, host probe, bounded shell-free bridge (`companion-result/v1`), selective drift detection, optional `M7` NL router, and program PRD | Public · `M6` + `M7` verified (`OpenSSL 4.1.0` & `4.1.1`) |
-| [aitls](https://github.com/cipherTLS-io/aitls) | Deterministic companion CLI (`aitls probe`, `diff`, `doc`, `expiry`, `inspect`, `explain`, opt-in review-first `ask`) and later operator inspection workbench (`M1`–`M3`) over unmodified OpenSSL | Public · `M6` + `M7` + `M0` verified (host OpenSSL `4.1.1`) |
+| [core](https://github.com/cipherTLS-io/core) | Ground-truth Rust engine (`crates/`, 0 external crates) + stdlib zero-CGo Go SDK (`bindings/go/`) — expanded `3.0`/`3.5`/`4.1` POD corpus, host stack probe, bounded shell-free bridge (`companion-result/v1`, `check-result/v1`), selective drift detection, optional `M7` lexical scoping adapter, and program PRD | Public · `M6` + `M7` verified (`M0` host-pinned verified; `M0.1` Docker builds pending) |
+| [aitls](https://github.com/cipherTLS-io/aitls) | Deterministic companion and execution guardrail CLI (`aitls probe`, `diff`, `doc`, `expiry`, `inspect`, `explain`, optional review-first `ask`) over unmodified OpenSSL for humans and external AI agents | Public · `M6` + `M7` + `M0` verified (host-pinned OpenSSL; `M1`–`M3` pending) |
 | [openssl-workshop](https://github.com/cipherTLS-io/openssl-workshop) | Hands-on OpenSSL lessons graded on real artifacts against pinned releases, with drift revalidation | Public · scaffold (later scope after `M0`) |
 
 ## Status
@@ -55,14 +55,15 @@ natural-language routing** (`aitls`) and **graded human labs** (`openssl-worksho
 </p>
 <!-- markframe:block:org-status-kpis:end -->
 
-Tagged `v0.1.0` (source and Go module only). **No prebuilt binary release is published yet.** Both
-`core` and `aitls` have passed their `M6` (deterministic documentation companion & read-only expiry
-bridge) and optional `M7` (bounded review-first NL router evaluation) acceptance gates against real
-Homebrew OpenSSL `4.1.0`/`4.1.1` and Apple LibreSSL `3.3.6`; `aitls` has also passed `M0`
-(multi-stack host probe, `3.5` vs `4.1` manpage diff, host-pinned chain inspect & explain), while
-`core` `M0` container builds (`M0.1`/`M0.3`) and `M0.5` gate remain pending a Docker daemon.
-Independent, clean-room open source — no sponsorship or endorsement by the OpenSSL Foundation is
-claimed. One maintainer (`veronaimars`).
+Tagged `v0.1.0` (source and Go module only; **no prebuilt binary release is published yet**).
+Both `core` and `aitls` pass their `M6` (deterministic documentation companion & read-only expiry
+bridge) and optional `M7` (compile-time optional lexical scoping experiment showing why `v0.1` does
+not bundle an LLM) acceptance gates. `core` embeds expanded upstream OpenSSL POD snapshots for
+`3.0.22` LTS, `3.5.9` LTS, and `4.1.1` (plus exact `4.1.0`/`4.1.1` M6 packs) and passes `M0`
+host-pinned chain verification, while `core` `M0.1` Docker image builds and `M0.5` gate remain
+pending a container daemon (`skeleton: true`). `aitls` passes `M0` (`probe --all`, `diff`,
+`inspect`, `explain`) against host-pinned OpenSSL. Independent, clean-room open source — no
+sponsorship or endorsement by the OpenSSL Foundation is claimed. One maintainer (`veronaimars`).
 
 <!-- markframe:block:org-scope-notice:start -->
 <p align="center">
