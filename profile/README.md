@@ -43,32 +43,30 @@ natural-language routing** (`aitls`) and **graded human labs** (`openssl-worksho
 
 | Repo | What it does | Status |
 |---|---|---|
-| [core](https://github.com/cipherTLS-io/core) | Ground-truth Rust engine (`crates/`, 0 external crates) + stdlib zero-CGo Go SDK (`bindings/go/`) — expanded `3.0`/`3.5`/`4.1` POD corpus, host stack probe, bounded shell-free bridge (`companion-result/v1`, `check-result/v1`), selective drift detection, optional `M7` lexical scoping adapter, and program PRD | Public · `M6` + `M7` verified (`M0` host-pinned verified; `M0.1` Docker builds pending) |
-| [aitls](https://github.com/cipherTLS-io/aitls) | Deterministic companion and execution guardrail CLI (`aitls probe`, `diff`, `doc`, `expiry`, `inspect`, `explain`, optional review-first `ask`) over unmodified OpenSSL for humans and external AI agents | Public · `M6` + `M7` + `M0` verified (host-pinned OpenSSL; `M1`–`M3` pending) |
+| [core](https://github.com/cipherTLS-io/core) | Ground-truth Rust engine (`crates/`, 0 external crates) + stdlib zero-CGo Go SDK (`bindings/go/`) — expanded `3.0`/`3.5`/`4.1` POD corpus, host stack probe, bounded shell-free bridge (`companion-result/v1`, `check-result/v1`), pinned `3.5.9`/`4.1.1` release containers, selective drift detection, optional `M7` lexical scoping adapter, and program PRD | Public · `M6` + `M7` + `M0` verified (`v0.1.1`) |
+| [aitls](https://github.com/cipherTLS-io/aitls) | Deterministic companion and execution guardrail CLI (`aitls probe`, `diff`, `doc`, `expiry`, `inspect`, `explain`, optional review-first `ask`) over unmodified OpenSSL for humans and external AI agents | Public · `M6` + `M7` + `M0` verified (`v0.1.1`; `M1`–`M3` pending) |
 | [openssl-workshop](https://github.com/cipherTLS-io/openssl-workshop) | Hands-on OpenSSL lessons graded on real artifacts against pinned releases, with drift revalidation | Public · scaffold (later scope after `M0`) |
 
 ## Status
 
 <!-- markframe:block:org-status-kpis:start -->
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/stats-org-status-kpis.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/stats-org-status-kpis-light.svg"/><img src="./brand/readme/stats-org-status-kpis.svg" width="100%" alt="VERIFIED ACCEPTANCE STATE · V0.1.0 -- GATES PASSED: M6 · M7 · M0, NL EVAL: 35 / 35, PINNED DOCS: 4.1 / 3.5, CORE DEPS: 0"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/stats-org-status-kpis.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/stats-org-status-kpis-light.svg"/><img src="./brand/readme/stats-org-status-kpis.svg" width="100%" alt="VERIFIED ACCEPTANCE STATE · V0.1.1 -- GATES PASSED: M6 · M7 · M0, SHELL CALLS: 0, PINNED PODS: 3.0 · 3.5 · 4.1, CORE DEPS: 0"/></picture>
 </p>
 <!-- markframe:block:org-status-kpis:end -->
 
-Tagged `v0.1.0` (source and Go module only; **no prebuilt binary release is published yet**).
+Tagged `v0.1.1` (source and Go module only; **no prebuilt binary release is published yet**).
 Both `core` and `aitls` pass their `M6` (deterministic documentation companion & read-only expiry
-bridge) and optional `M7` (compile-time optional lexical scoping experiment showing why `v0.1` does
-not bundle an LLM) acceptance gates. `core` embeds expanded upstream OpenSSL POD snapshots for
-`3.0.22` LTS, `3.5.9` LTS, and `4.1.1` (plus exact `4.1.0`/`4.1.1` M6 packs) and passes `M0`
-host-pinned chain verification, while `core` `M0.1` Docker image builds and `M0.5` gate remain
-pending a container daemon (`skeleton: true`). `aitls` passes `M0` (`probe --all`, `diff`,
-`inspect`, `explain`) against host-pinned OpenSSL. Independent, clean-room open source — no
+bridge), optional `M7` (compile-time optional lexical scoping experiment showing why `v0.1` does
+not bundle an LLM), and `M0` (`host probe --all`, expanded `3.0.22`/`3.5.9`/`4.1.1` POD corpus &
+option diff, real `openssl verify` chain checks across host OpenSSL and digest-pinned `3.5.9`/`4.1.1`
+containers, and release-bound `explain`) acceptance gates. Independent, clean-room open source — no
 sponsorship or endorsement by the OpenSSL Foundation is claimed. One maintainer (`veronaimars`).
 
 <!-- markframe:block:org-scope-notice:start -->
 <p align="center">
   <a href="https://github.com/cipherTLS-io/core/blob/main/docs/user/limitations.md">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/callout-org-scope-notice.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/callout-org-scope-notice-light.svg"/><img src="./brand/readme/callout-org-scope-notice.svg" width="100%" alt="INDEPENDENT · V0.1.0 SOURCE: Clean-room open source — no prebuilt binaries published yet"/></picture>
+    <picture><source media="(prefers-color-scheme: dark)" srcset="./brand/readme/callout-org-scope-notice.svg"/><source media="(prefers-color-scheme: light)" srcset="./brand/readme/callout-org-scope-notice-light.svg"/><img src="./brand/readme/callout-org-scope-notice.svg" width="100%" alt="INDEPENDENT · V0.1.1 SOURCE: Clean-room open source — no prebuilt binaries published yet"/></picture>
   </a>
 </p>
 <!-- markframe:block:org-scope-notice:end -->
